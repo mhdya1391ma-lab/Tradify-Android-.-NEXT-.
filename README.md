@@ -1,2 +1,2 @@
-# Tradify-Android-.-NEXT-.
+# ZENTRIX-Android.
 Tradify Android APK Builder

@@ -1,0 +1,5 @@
+Windows environment variables for Telegram:
+TRADIFY_TELEGRAM_TOKEN=your_bot_token
+TRADIFY_TELEGRAM_CHAT_ID=your_chat_id
+
+Never share your token. Prefer setting these in Windows Environment Variables rather than saving secrets in source code.
